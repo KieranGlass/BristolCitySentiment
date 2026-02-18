@@ -238,5 +238,3 @@ root.grid_rowconfigure(2, weight=1)
 root.grid_rowconfigure(3, weight=1)
 
 root.mainloop()
-
-
